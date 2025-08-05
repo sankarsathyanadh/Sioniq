@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>DashboardBySankar</title>
+        <link href="assets/css/style.css" rel="stylesheet" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD" crossorigin="anonymous" />
+      
+    </head>
+    <body>
+        <div class="container-fluid">
+            <div class="row flex-nowrap">
+                <!-- Sidebar -->
+                <nav id="sidebarMenu" class="col-auto col-md-3 col-lg-2 col-xl-2 px-sm-2 px-0 sidebar collapse d-md-block">
+                    <div class="d-flex flex-column pt-3 min-vh-100">
+                        <div class="d-flex d-md-none flex-row justify-content-between align-items-center">
+                            <img src="assets/images/logoDashboard.svg" alt="logo" class="w-75" />
+
+                            <button class="btn btn-outline-dark d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu">
+                                <i class="bi bi-x-lg"></i>
+                            </button>
+                        </div>
+                        <a href="#" class="d-none d-md-block text-white text-decoration-none text-center mb-3 fs-4">
+                            <img src="assets/images/logoDashboard.svg" alt="logo" class="w-100" />
+                        </a>
+
+                        <ul class="nav nav-pills flex-column mb-auto Dashboard_nav mt-5">
+                            <li class="active">
+                                <a href="#" class="nav-link"> <i class="bi bi-microsoft"></i> Dashboard</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link"><i class="bi bi-suitcase-lg"></i> Jobs</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link"><i class="bi bi-calendar"></i> Schedule</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link"><i class="bi bi-files"></i> Documents</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link"> <i class="bi bi-bar-chart"></i> Statistics</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link"><i class="bi bi-people"></i> Community</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link"><i class="bi bi-chat"></i> Messages</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link"><i class="bi bi-box-arrow-right"></i> Logout</a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+                <div class="col col-md-9 col-lg-10 col-xl-10">
+                    <div class="row">
+                        <!-- Main content -->
+                        <div class="col-12 col-md-12 col-lg-9 col-xl-9 py-3 content content_main">
+                            <!-- Top Navbar -->
+                            <nav class="navbar navbar-expand-lg">
+                                <div class="container-fluid">
+                                    <button class="btn btn-outline-dark d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu">
+                                        <i class="bi bi-list"></i>
+                                    </button>
+                                    <a class="navbar-brand ms-2 fw-bold" href="#">Dashboard</a>
+                                    <div class="collapse navbar-collapse justify-content-end">
+                                        <form class="d-none d-sm-inline-block form-inline mr-auto ml-md-3 my-2 my-md-0 mw-100 navbar-search">
+                                            <div class="input-group">
+                                                <input type="text" class="form-control border-0 small" placeholder="Search for..." aria-label="Search" aria-describedby="basic-addon2" />
+                                                <div class="input-group-append">
+                                                    <button class="btn btn-primary" type="button">
+                                                        <i class="bi bi-search"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                        <!-- <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="#">Notifications</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Profile</a></li>
+            </ul> -->
+                                    </div>
+                                </div>
+                            </nav>
+
+                            <!-- Dashboard Cards -->
+                            <div class="row g-3 py-2 align-items-stretch">
+                                <div class="col-md-4">
+                                    <div class="card card_dashboard h-100">
+                                        <div class="text-end px-2" style="line-height: 0px;"><i class="bi bi-three-dots txt_ash fs-5 cursor_point"></i></div>
+                                        <div class="card-body d-flex flex-row justify-content-between align-items-center mb-1">
+                                            <div>
+                                                <p class="txt_ash fw-normal mb-1">Total Application</p>
+                                                <h4 class="card-text fs-4 fw-bold mb-1">5672</h4>
+                                                <p class="txt_blue txt_small mb-1"><i class="bi bi-arrow-up-right-circle-fill"></i> +14% Inc</p>
+                                            </div>
+                                            <div class="">
+                                                <div class="progress blue">
+                                                    <span class="progress-left">
+                                                        <span class="progress-bar bdr_blue"></span>
+                                                    </span>
+                                                    <span class="progress-right">
+                                                        <span class="progress-bar bdr_blue"></span>
+                                                    </span>
+                                                    <div class="progress-value txt_blue">90%</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card card_dashboard h-100 ">
+                                        <div class="text-end px-2" style="line-height: 0px;"><i class="bi bi-three-dots txt_ash fs-5 cursor_point"></i></div>
+                                        <div class="card-body d-flex flex-row justify-content-between align-items-center mb-1">
+                                            <div>
+                                                <p class="txt_ash fw-normal mb-1">Shortlisted Candidates</p>
+                                                <h4 class="card-text fs-4 fw-bold mb-1">3272</h4>
+                                                <p class="txt_yellow txt_small mb-1"><i class="bi bi-arrow-up-right-circle-fill"></i> +20% Inc</p>
+                                            </div>
+                                            <div class="">
+                                                <div class="progress blue">
+                                                    <span class="progress-left">
+                                                        <span class="progress-bar bdr_yellow"></span>
+                                                    </span>
+                                                    <span class="progress-right">
+                                                        <span class="progress-bar bdr_yellow"></span>
+                                                    </span>
+                                                    <div class="progress-value txt_yellow">90%</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 h-100">
+                                    <div class="card card_dashboard">
+                                        <div class="text-end px-2" style="line-height: 0px;"><i class="bi bi-three-dots txt_ash fs-5 cursor_point"></i></div>
+                                        <div class="card-body d-flex flex-row justify-content-between align-items-center mb-1">
+                                            <div>
+                                                <p class="txt_ash fw-normal mb-1">Rejected Candidates</p>
+                                                <h4 class="card-text fs-4 fw-bold mb-1">1055</h4>
+                                                <p class="txt_orange txt_small mb-1"><i class="bi bi-arrow-up-right-circle-fill"></i> +14% Inc</p>
+                                            </div>
+                                            <div class="">
+                                                <div class="progress blue">
+                                                    <span class="progress-left">
+                                                        <span class="progress-bar bdr_orange"></span>
+                                                    </span>
+                                                    <span class="progress-right">
+                                                        <span class="progress-bar bdr_orange"></span>
+                                                    </span>
+                                                    <div class="progress-value txt_orange">90%</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row py-2 g-3">
+                                <div class="col-md-8 align-items-stretch">
+                                    <div class="card card_dashboard p-2 h-100">
+                                        <div>
+                                            <div class="d-flex mb-2 flex-row justify-content-between">
+                                                <h6 class="text-dark">Start of Active Applications</h6>
+                                                <div class="dropdown">
+                                                    <button class="btn btn-outline-secondary btn-sm dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="bi bi-calendar3-event"></i> Week
+                                                    </button>
+                                                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                                        <li><a class="dropdown-item" href="#">Month</a></li>
+                                                        <li><a class="dropdown-item" href="#">Year</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <canvas id="weeklyStackedBar"></canvas>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card card_dashboard p-2 h-100">
+                                        <div class="chart_bar_right">
+                                            <div class="d-flex mb-2 flex-row justify-content-between">
+                                                <h6 class="text-dark">Acquisitions</h6>
+                                                <div class="dropdown">
+                                                    <button class="btn btn-outline-secondary btn-sm dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="bi bi-calendar3-event"></i> Month
+                                                    </button>
+                                                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                                        <li><a class="dropdown-item" href="#">Week</a></li>
+                                                        <li><a class="dropdown-item" href="#">Year</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="chart-row">
+                                                <div class="label-icon"></div>
+                                                <div class="label-text">Applications</div>
+                                                <div class="chart-wrapper"><canvas id="bar1"></canvas></div>
+                                                <div class="percentage-text">80%</div>
+                                            </div>
+
+                                            <div class="chart-row">
+                                                <div class="label-icon" style="background-color: #ffc107;"></div>
+                                                <div class="label-text">Shortlisted</div>
+                                                <div class="chart-wrapper"><canvas id="bar2"></canvas></div>
+                                                <div class="percentage-text">65%</div>
+                                            </div>
+
+                                            <div class="chart-row">
+                                                <div class="label-icon" style="background-color: #ffc107;"></div>
+                                                <div class="label-text">Rejected</div>
+                                                <div class="chart-wrapper"><canvas id="bar3"></canvas></div>
+                                                <div class="percentage-text">45%</div>
+                                            </div>
+                                            <div class="chart-row">
+                                                <div class="label-icon" style="background-color: #848484;"></div>
+                                                <div class="label-text">On Hold</div>
+                                                <div class="chart-wrapper"><canvas id="bar4"></canvas></div>
+                                                <div class="percentage-text">35%</div>
+                                            </div>
+                                            <div class="chart-row">
+                                                <div class="label-icon" style="background-color: #08bf82;"></div>
+                                                <div class="label-text">Finalised</div>
+                                                <div class="chart-wrapper"><canvas id="bar5"></canvas></div>
+                                                <div class="percentage-text">25%</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row py-2 g-3 align-items-stretch">
+                                <div class="col-md-8">
+                                    <div class="card card_dashboard p-2 h-100">
+                                        <div>
+                                            <div class="d-flex mb-2 flex-row justify-content-between">
+                                                <h6 class="text-dark">Applications Received Time</h6>
+                                                <div class="dropdown">
+                                                    <button class="btn btn-outline-secondary btn-sm dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="bi bi-calendar3-event"></i> Today
+                                                    </button>
+                                                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                                        <li><a class="dropdown-item" href="#">Month</a></li>
+                                                        <li><a class="dropdown-item" href="#">Year</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div id="lineChartContainer">
+                                                <canvas id="lineChart" height="300"></canvas>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card card_dashboard p-2 h-100">
+                                        <h6 class="text-dark mb-2">Candidates By Gender</h6>
+
+                                        <div class="chart_container_donut">
+                                            <canvas id="donutChart"></canvas>
+                                            <div class="center-icon">
+                                                <!-- You can use ♂ or ♀ or Font Awesome -->
+                                                <i class="bi bi-gender-ambiguous"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-3 col-xl-3 py-3 content content_right">
+                            <nav class="mb-4" aria-label="right">
+                                <div class="container-fluid">
+                                    <ul class="navbar-nav d-flex flex-row justify-content-end align-items-center">
+                                        <li class="nav-item px-2">
+                                            <a class="nav-link" href="#"><i class="bi bi-question-circle"></i></a>
+                                        </li>
+                                        <li class="nav-item px-2">
+                                            <a class="nav-link" href="#"><i class="bi bi-gear"></i></a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <div class="ms-auto dropdown">
+                                                <a class="d-flex align-items-center text-decoration-none dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                    <img src="assets/images/profile.jpg" alt="user" class="rounded-circle me-2" width="24" height="24" />
+                                                </a>
+                                                <ul class="dropdown-menu dropdown-menu-end">
+                                                    <li><a class="dropdown-item" href="#">Profile</a></li>
+                                                    <li><a class="dropdown-item" href="#">Settings</a></li>
+
+                                                    <li><a class="dropdown-item" href="#">Logout</a></li>
+                                                </ul>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 mt-2">
+                                    <div class="profilesec d-flex flex-column justify-content-center align-items-center">
+                                        <img src="assets/images/profile.jpg" alt="promage" class="w-50 mx-auto rounded-circle" />
+                                        <h6 class="text-dark my-1">Tom Cruise</h6>
+                                        <p class="txt_small txt_ash mb-1">Director of Recruting</p>
+                                        <p class="txt_small txt_blue"><i class="bi bi-geo-alt"></i> New York, US</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 col-lg-12 mt-2">
+                                    <div class="job_posted d-flex flex-column">
+                                        <div class="d-flex flex-row align-items-center">
+                                            <h6 class="text-dark flex-fill">Job Posted</h6>
+                                            <button class="btn_plus mx-1"><i class="bi bi-plus"></i> Add</button>
+                                            <button class="btn_ash"><i class="bi bi-chevron-right"></i></button>
+                                        </div>
+                                        <div>
+                                            <div class="card_right_job bg_orange my-2">
+                                                <div class="letter_big">
+                                                    95
+                                                </div>
+                                                <div class="flex-fill">
+                                                    <div class="flex flex-column p-2">
+                                                        <p class="mb-0 txt_card">Sr Android Developer</p>
+                                                        <p class="txt_small mb-0">Total Application</p>
+                                                    </div>
+                                                </div>
+                                                <div class="form-check form-switch">
+                                                    <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckChecked" checked />
+                                                </div>
+                                            </div>
+                                            <div class="card_right_job bg_blue my-2">
+                                                <div class="letter_big">
+                                                    65
+                                                </div>
+                                                <div class="flex-fill">
+                                                    <div class="flex flex-column p-2">
+                                                        <p class="mb-0 txt_card">UI Developer</p>
+                                                        <p class="txt_small mb-0">Total Application</p>
+                                                    </div>
+                                                </div>
+                                                <div class="form-check form-switch">
+                                                    <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckChecked" checked />
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 col-lg-12 mt-2">
+                                    <div class="d-flex flex-row align-items-center">
+                                        <h6 class="text-dark flex-fill">Reminders</h6>
+
+                                        <i class="bi bi-bell-fill text-dark"></i>
+                                    </div>
+
+                                    <div class="notification_cls">
+                                        <div class="d-flex align-items-center">
+                                            <div class="">
+                                                <div class="icon-circle bg_light_ash py-1 px-2 rounded">
+                                                    <i class="bi bi-arrow-clockwise"></i>
+                                                </div>
+                                            </div>
+                                            <div class="flex-fill d-flex flex-column align-self-center p-2">
+                                                <div class="txt_small">Subscription expires Today</div>
+                                                <span class="txt_small">Renew Now</span>
+                                            </div>
+                                            <p class="txt_V_small txt_ash">5.30 PM</p>
+                                        </div>
+                                        <div class="d-flex align-items-center">
+                                            <div class="">
+                                                <div class="icon-circle bg_light_org py-1 px-2 rounded">
+                                                    <i class="bi bi-file-earmark"></i>
+                                                </div>
+                                            </div>
+                                            <div class="flex-fill d-flex flex-column align-self-center p-2">
+                                                <div class="txt_small">4 New Application for</div>
+                                                <span class="txt_small">IOS Developer</span>
+                                            </div>
+                                            <p class="txt_V_small txt_ash">6.30 PM</p>
+                                        </div>
+                                        <div class="d-flex align-items-center">
+                                            <div class="">
+                                                <div class="icon-circle bg_light_red text-danger py-1 px-2 rounded">
+                                                    <i class="bi bi-x-circle"></i>
+                                                </div>
+                                            </div>
+                                            <div class="flex-fill d-flex flex-column align-self-center p-2">
+                                                <div class="txt_small">Close the job for</div>
+                                                <span class="txt_small">Design Lead</span>
+                                            </div>
+                                            <p class="txt_V_small txt_ash">7.30 PM</p>
+                                        </div>
+                                        <div class="d-flex align-items-center">
+                                            <div class="">
+                                                <div class="icon-circle bg_light_green text-success py-1 px-2 rounded">
+                                                    <i class="bi bi-archive"></i>
+                                                </div>
+                                            </div>
+                                            <div class="flex-fill d-flex flex-column align-self-center p-2">
+                                                <div class="txt_small">Drafted job for</div>
+                                                <span class="txt_small">Web developer</span>
+                                            </div>
+                                            <p class="txt_V_small txt_ash">8.30 PM</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>
